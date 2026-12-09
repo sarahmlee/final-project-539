@@ -1,0 +1,225 @@
+*:focus {
+    border: 5px dashed green;
+}
+
+.skip {
+    position: absolute;
+    top: -65px;
+    background-color: #FFCB05;
+    color: #00274C;
+}
+
+.skip:focus {
+    top: 25px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background-color: black;
+    font-family: "Limelight", sans-serif;
+}
+
+.site-name {
+    color: #D93640;
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-decoration: none;
+    padding: 0px;
+}
+
+nav li {
+    padding: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h2, h3 {
+    font-family: "Oswald", sans-serif;
+    font-weight: 600;
+}
+
+body {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    background-color: black;
+    color: black;
+    margin: 0;
+}
+
+.movies-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    padding: 16px;
+    margin: auto;
+    align-items: start;
+}
+
+h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 3rem;
+    font-family: "Oswald", sans-serif;
+    font-weight: 800;
+    color: white;
+}
+
+h2 {
+    line-height: 2;
+}
+
+#filter-genres {
+    color: white;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.movie-card {
+    grid-column: span 2;
+    padding: 32px;
+    background:
+        radial-gradient(circle at top left, black 40px, transparent 40px),
+        radial-gradient(circle at top right, black 40px, transparent 40px),
+        radial-gradient(circle at bottom left, black 40px, transparent 40px),
+        radial-gradient(circle at bottom right, black 40px, transparent 40px),
+        #6acbe0
+}
+
+.ticket {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border: 2px solid black;
+    border-radius: 15px;
+    margin: 8px;
+}
+
+.ticket-sub {
+    grid-column: span 3;
+    text-align: center;
+    border-bottom: 2px solid black;
+    padding: 8px;
+    margin: 0;
+}
+
+.ticket-sub-2 {
+    grid-column: span 3;
+    text-align: center;
+    border-top: 2px solid black;
+    padding: 8px;
+    margin: 0px;
+}
+
+.title {
+    grid-column: span 3;
+    text-align: center;
+    border-bottom: 2px solid black;
+    padding: 16px;
+    text-transform: uppercase;
+    margin: 0px;
+}
+
+.rating {
+    grid-column: span 3;
+    text-align: center;
+    border-bottom: 2px solid black;
+    padding: 8px;
+    margin: 0px;
+}
+
+.year {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: larger;
+    margin-bottom: 0px;
+    text-align: center;
+}
+
+.title {
+    padding: 16px 8px;
+    font-size: 2rem;
+}
+
+.synopsis {
+    grid-column: span 2;
+    padding: 8px;
+}
+
+.genres {
+    padding: 8px;
+    border-left: 2px solid black;
+}
+
+.checked {
+    color: orange;
+}
+
+#filter-genres {
+    color: white;
+    text-align: center;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 16px;
+    gap: 16px;
+}
+
+.filter-buttons button {
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    border-radius: 0;
+    padding: 8px 16px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button:focus {
+    text-decoration: underline;
+}
+
+@media screen and (min-width: 728px) {
+
+    .movies-list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-column: span 2;
+    }
+
+}
+
+@media screen and (min-width: 1280px) {
+
+    .movies-list {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        grid-column: span 2;
+    }
+
+}
