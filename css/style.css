@@ -98,12 +98,65 @@ h3 {
 .movie-card {
     grid-column: span 2;
     padding: 32px;
+    perspective: 1600px;
+}
+
+.card-inner {
+    display: grid;
+    transform-style: preserve-3d;
+    transition: transform 0.75s ease; /*card flip animation code from [...]*/
+}
+
+.card-front, .card-back {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    padding: 32px;
     background:
         radial-gradient(circle at top left, black 40px, transparent 40px),
         radial-gradient(circle at top right, black 40px, transparent 40px),
         radial-gradient(circle at bottom left, black 40px, transparent 40px),
         radial-gradient(circle at bottom right, black 40px, transparent 40px),
-        #6acbe0
+        #6acbe0;
+}
+
+.card-back {
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+
+.card-back h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+
+.card-back p {
+    padding: 16px;
+    line-height: 1.6;
+}
+
+.movie-card.flipped .card-inner {
+    transform: rotateY(180deg);
+}
+
+.button-flip {
+    display: block;
+    margin: 16px auto;
+    padding: 12px 24px;
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.button-flip:hover,.button-flip:focus {
+    background: white;
+    color: black;
 }
 
 .ticket {
@@ -204,6 +257,14 @@ h3 {
     text-decoration: underline;
 }
 
+@media (prefers-reduced-motion: reduce) {
+
+    .card-inner {
+        transition: none;
+    }
+
+}
+
 @media screen and (min-width: 728px) {
 
     .movies-list {
@@ -211,6 +272,18 @@ h3 {
         grid-template-columns: repeat(4, 1fr);
         grid-column: span 2;
     }
+
+    .button-flip {
+        visibility: hidden;
+    }
+
+    @media (hover:hover) {
+
+    .movie-card:hover .card-inner {
+        transform: rotateY(180deg);
+    }
+
+}
 
 }
 
