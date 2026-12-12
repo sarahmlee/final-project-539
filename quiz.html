@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <!-- star icons stylesheet code from w3schools -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Get Your Recommendation</title>
+</head>
+
+<body>
+
+    <header>
+        <a class="skip" href="#main">Skip to Main Content</a>
+        <a class="site-name" href="index.html">Sarah's Cinema</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">The Collection</a></li>
+                <li><a href="filter.html">The Billboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="quiz">
+
+        <h1>Get a Movie Recommendation</h1>
+
+        <form id="recommendation-quiz">
+
+            <h2>What interests you the most when watching a movie?</h2>
+            <label><input type="radio" name="interest" value="plot" required> The plot</label>
+            <label><input type="radio" name="interest" value="characters" required> The characters</label>
+            <label><input type="radio" name="interest" value="aesthetics" required> The aesthetics</label>
+
+            <h2>What are you in the mood for?</h2>
+            <label><input type="radio" name="mood" value="heartbreak" required> Break my heart</label>
+            <label><input type="radio" name="mood" value="escape" required> I need to escape</label>
+            <label><input type="radio" name="mood" value="laugh" required> Ready to laugh</label>
+
+            <h2>Are you comfortable watching a movie in another language?</h2>
+            <label><input type="radio" name="language" value="yes" required> Sign me up</label>
+            <label><input type="radio" name="language" value="any" required> I don't care</label>
+            <label><input type="radio" name="language" value="english" required> I'd like something in English</label>
+
+            <button type="submit">Recommend a Movie</button>
+
+        </form>
+
+        <section id="result">
+
+           <article class="movie-card" id="movie-1" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0001</p>
+
+                            <div class="title">
+                                <h2>I Love Boosters</h2>
+                                <p>by Boots Riley</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>WELCOME TO A NEW WORLD OF STYLE. A fearless crew of inventive young women turn shoplifting into a radical act of defiance.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Crime</li>
+                                    <li>Science Fiction</li>
+                                    <li>Comedy</li>
+                                </ul>
+                            </div>
+
+                            <p class="ticket-sub-2">No. 0001</p>
+                        </div>
+
+                        <p class="year">Released in 2026</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-2" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0002</p>
+
+                            <div class="title">
+                                <h2>Drive My Car</h2>
+                                <p>by Ryusuke Hamaguchi</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>Yusuke Kafuku, a stage actor and director, still unable, after two years, to cope with the loss of his beloved wife, accepts to direct Uncle Vanya at a theater festival in Hiroshima. There he meets Misaki, an introverted young woman, appointed to drive his car. In between rides, secrets from the past and heartfelt confessions will be unveiled.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genre</h3>
+                                <ul>
+                                    <li>Drama</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2021</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-3" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0003</p>
+
+                            <div class="title">
+                                <h2>Columbus</h2>
+                                <p>by Kogonada</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>When a renowned architecture scholar falls suddenly ill during a speaking tour, his son Jin finds himself stranded in Columbus, Indiana - a small Midwestern city celebrated for its many significant modernist buildings. Jin strikes up a friendship with Casey, a young architecture enthusiast who works at the local library.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genre</h3>
+                                <ul>
+                                    <li>Drama</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2017</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-4" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0004</p>
+
+                            <div class="title">
+                                <h2>Our Little Sister</h2>
+                                <p>by Hirokazu Kore-eda</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>After the death of their estranged father, three adult sisters invite their teenaged half-sister to live with them.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genre</h3>
+                                <ul>
+                                    <li>Drama</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2015</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-5" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0005</p>
+
+                            <div class="title">
+                                <h2>Julian</h2>
+                                <p>by Cato Kusters</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>After an unexpected encounter, Fleur and Julian fall madly in love. Soon after Julian proposes, an ambitious, yet challenging idea starts to dawn on Fleur. Slowly but surely, she works out a plan to get married in every country where she and her wife are allowed to do so. Fueled by their love and a rising sense of urgency, they take a leap of faith. After only four marriages, their journey comes to an inevitable, painful halt.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genre</h3>
+                                <ul>
+                                    <li>Drama</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2025</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-6" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0006</p>
+
+                            <div class="title">
+                                <h2>You Can See Everything</h2>
+                                <p>by Nathan Fielder & Lance Oppenheimer</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genre</h3>
+                                <ul>
+                                    <li>Documentary</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2026</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-7" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0007</p>
+
+                            <div class="title">
+                                <h2>The Dream Songs</h2>
+                                <p>by Cho Hyun-Chul</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>On the afternoon of the day before her school trip, Se-mi wakes up from her strange dream and heads to her Ha-eun. It was because she felt like she had to convey the feelings she had been holding back for a long time today. However, unlike her overflowing heart, the two keep falling apart.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Drama</li>
+                                    <li>Romance</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2022</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-8" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0008</p>
+
+                            <div class="title">
+                                <h2>In The Mood For Love</h2>
+                                <p>by Wong Kar-Wai</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>Two neighbors form a strong bond after both suspect extramarital activities of their spouses. However, they agree to keep their bond platonic so as not to commit similar wrongs.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Drama</li>
+                                    <li>Romance</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2000</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-9" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0009</p>
+
+                            <div class="title">
+                                <h2>Everything Everywhere All At Once</h2>
+                                <p>by Daniel Scheinert & Daniel Kwan</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>An aging Chinese immigrant is swept up in an insane adventure, where she alone can save what's important to her by connecting with the lives she could have led in other universes.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Science Fiction</li>
+                                    <li>Action</li>
+                                    <li>Adventure</li>
+                                    <li>Comedy</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2022</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-10" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0010</p>
+
+                            <div class="title">
+                                <h2>Arrival</h2>
+                                <p>by Denis Villeneuve</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Science Fiction</li>
+                                    <li>Mystery</li>
+                                    <li>Drama</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2016</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-11" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0011</p>
+
+                            <div class="title">
+                                <h2>Children of Men</h2>
+                                <p>by Alfonso Cuaron</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>In 2027, in a chaotic world in which humans can no longer procreate, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea, where her child's birth may help scientists save the future of humankind.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Science Fiction</li>
+                                    <li>Action</li>
+                                    <li>Thriller</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2006</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-12" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0012</p>
+
+                            <div class="title">
+                                <h2>Swing Girls</h2>
+                                <p>by Shinobu Yaguchi</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>A group of delinquent high school girls form a band when they accidentally poison their school's brass band and have to replace them.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Comedy</li>
+                                    <li>Music</li>
+                                    <li>Drama</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2004</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-13" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0013</p>
+
+                            <div class="title">
+                                <h2>Dog Day Afternoon</h2>
+                                <p>by Sidney Lumet</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>Based on the true story of would-be Brooklyn bank robbers John Wojtowicz and Salvatore Naturile. Sonny and Sal attempt a bank heist which quickly turns sour and escalates into a hostage situation and stand-off with the police. As Sonny's motives for the robbery are slowly revealed and things become more complicated, the heist turns into a media circus.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Thriller</li>
+                                    <li>Crime</li>
+                                    <li>Drama</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 1975</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-14" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0014</p>
+
+                            <div class="title">
+                                <h2>The Host</h2>
+                                <p>by Bong Joon-Ho</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>A teenage girl is captured by a giant mutated squid-like creature that appears from Seoul's Han River after toxic waste was dumped in it, prompting her family into a frantic search for her.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Science Fiction</li>
+                                    <li>Horror</li>
+                                    <li>Drama</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2006</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+            <article class="movie-card" id="movie-15" hidden>
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="ticket">
+                            <p class="ticket-sub">No. 0015</p>
+
+                            <div class="title">
+                                <h2>Sinners</h2>
+                                <p>by Ryan Coogler</p>
+                            </div>
+
+                            <div class="rating"> <!-- star rating code from w3schools -->
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+
+                            <div class="synopsis">
+                                <h3>Synopsis</h3>
+                                <p>Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.</p>
+                            </div>
+
+                            <div class="genres">
+                                <h3>Genres</h3>
+                                <ul>
+                                    <li>Thriller</li>
+                                    <li>Horror</li>
+                                    <li>Action</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="year">Released in 2025</p>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <h2>My Review</h2>
+                        <p>Blah blah blah blah Blah blah blah blah Blah blah blah blah Blah blah blah blah.</p>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="button-flip">
+                    Flip Ticket To Read My Review
+                </button>
+            </article>
+
+        </section>
+
+    </main>
+
+    <script src="javascript/quiz.js"></script>
+    <script src="javascript/flip.js"></script>
+
+</body>
+</html>
